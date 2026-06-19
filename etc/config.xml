@@ -1,0 +1,16 @@
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <payment>
+            <adminpayment>
+                <active>0</active>
+                <model>PL\Adminpayment\Model\Adminpayment</model>
+                <payment_action>authorize</payment_action>
+                <title>Payment Method for Admin</title>
+                <order_status>pending</order_status>
+                <capture_auto>1</capture_auto>
+                <shipment_auto>0</shipment_auto>
+                <allowspecific>0</allowspecific>
+            </adminpayment>
+        </payment>
+    </default>
+</config>
