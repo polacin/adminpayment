@@ -1,5 +1,5 @@
 {
-    "name": "polacin/adminpayment",
+    "name": "polacin/admin-payment",
     "description": "The Admin Payment Method for Magento 2 is a lightweight but powerful module that allows store administrators to create orders using a dedicated backend-only payment method.",
     "type": "magento2-module",
     "license": "proprietary",
